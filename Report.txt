@@ -1,0 +1,9 @@
+1. import pandas
+2. import csv file and load it 
+3. head() : load first five rows of a data frame
+4. info() : prints information about data frame, prints column, column data type, count, memory usage, range index etc
+5. describe() : it is used to generate statistical summary of dataframe "count, mean, median, std deviation, min/max 25,50,75% etc"
+6. isnull().sum() : to find out null values in the data
+7. filled null values using median, fills null value used category specific patterns
+8. changed the columns name_case (camel_case) so that it is easy to write sql query
+   make code understand and easy to write sql query 
